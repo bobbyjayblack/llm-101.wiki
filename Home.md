@@ -4,10 +4,10 @@ LLM 101 is a local, audio-first introduction to AI systems. It combines six less
 
 ## Start here
 
-- [Getting started](Getting-started): install, launch, stop, and update the course.
-- [Narration and word underlining](Narration-and-word-underlining): voices, 1.3× playback, prepared audio, and synchronized words.
-- [Troubleshooting](Troubleshooting): startup, audio, word timing, and saved notes.
-- [Development and verification](Development-and-verification): architecture, source files, tests, and measured results.
+- [Getting started](https://github.com/bobbyjayblack/llm-101/wiki/Getting-started): install, launch, stop, and update the course.
+- [Narration and word underlining](https://github.com/bobbyjayblack/llm-101/wiki/Narration-and-word-underlining): voices, 1.3× playback, prepared audio, and synchronized words.
+- [Troubleshooting](https://github.com/bobbyjayblack/llm-101/wiki/Troubleshooting): startup, audio, word timing, and saved notes.
+- [Development and verification](https://github.com/bobbyjayblack/llm-101/wiki/Development-and-verification): architecture, source files, tests, and measured results.
 
 ## What is available
 

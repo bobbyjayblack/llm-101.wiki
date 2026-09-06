@@ -1,0 +1,50 @@
+# Narration and word underlining
+
+## Choose a voice and speed
+
+Open **Reading & audio settings**. Local AI narration offers three original synthetic voices:
+
+| Narrator | Description |
+| --- | --- |
+| Claire | Gentle American; default, with a soft tone and subtle whimsical lilt |
+| Grace | Warm American |
+| Helen | Refined American |
+
+Use **Preview voice** to compare them. Close settings to reach the main pause/resume and stop controls. No person's reference recording is supplied or cloned.
+
+Playback defaults to **1.3×**. Speed changes preserve pitch and reuse the recordings. Existing settings received the requested 1.3× change once; subsequent choices remain saved.
+
+## Follow the words
+
+The currently spoken word has an **underline in the same color as the text**. There is no word background fill and no text-color change. The active passage has its own broader indicator.
+
+Local Wav2Vec2 alignment estimates each word's position in the actual recording. The player follows those saved timings using the audio clock, so the underline follows speed changes and pause/resume. Tiny gaps between connected words retain the preceding underline to avoid flicker; longer pauses clear it. Stop, replay, and lesson or voice changes clear stale underlining.
+
+Word styling preserves the original text and does not announce every word to screen readers. It requires a browser supporting the CSS Custom Highlight API. Older browsers retain passage highlighting. Browser voices can underline words only when they emit word-boundary events.
+
+Acoustic boundaries are estimates, especially for numbers, acronyms, and unusual pronunciations. Newly generated audio may start before its timing file is ready; the underline joins when the timings arrive. Timing preparation never blocks playback.
+
+## Prepare audio for quick playback
+
+The launcher automatically prepares Claire's course narration: currently **127 unique clips**, including all **84 lesson-reading segments** first, followed by static practice, feedback, and preview material. It also saves word timings. Already saved recordings bypass the speech model's generation queue, and the player fetches the next segment ahead of time.
+
+For a particular lesson or another narrator, select **Prepare lesson audio**. It prepares both recordings and word timings and can be canceled. Selecting Play or changing lessons or voices cancels this manual preparation.
+
+Other voices, changed course text, and dynamic experiment results may require initial generation. Quick cached playback does not imply instant synthesis for new text.
+
+## Local storage and processing
+
+| Location | Contents |
+| --- | --- |
+| `.models/` | Downloaded Qwen and word-alignment models |
+| `.audio/voices/` | Synthetic narrator reference WAVs |
+| `.audio/course/` | Durable prepared course WAVs |
+| `.audio/timings/` | Saved acoustic word timings |
+| `.audio/cache/` | Other generated speech; approximately 1 GB temporary cache |
+| `.service/` | Service logs and preparation progress |
+
+These folders are ignored by Git. Durable course recordings survive temporary-cache cleanup. Voice and text changes use separate recording identities so old versions are not reused for changed content.
+
+Qwen VoiceDesign creates the references during setup; the Qwen Base model generates narration on the GPU. Word alignment runs on the CPU. Normal local narration uses downloaded models offline and sends no text to a cloud speech service. Stop the services with `stop.bat` to unload them.
+
+See [Troubleshooting](https://github.com/bobbyjayblack/llm-101/wiki/Troubleshooting) if audio or underlining is unavailable.

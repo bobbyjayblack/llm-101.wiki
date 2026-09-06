@@ -1,0 +1,1 @@
+Copyright © 2026 Bobby Jay Black and contributors. Free for noncommercial use under the [LLM 101 Noncommercial License](https://github.com/bobbyjayblack/llm-101/blob/main/LICENSE.md). Third-party components retain their own terms.

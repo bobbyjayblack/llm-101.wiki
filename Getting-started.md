@@ -1,0 +1,55 @@
+# Getting started
+
+## Requirements
+
+For the Windows local AI narrator, install Git, Node.js, [uv](https://docs.astral.sh/uv/getting-started/installation/), and a current NVIDIA driver. The tested system has an RTX 4090 with 24 GB VRAM and 64 GB system RAM; this is a tested configuration, not a measured minimum requirement. Allow roughly 15–20 GB of disk space for models, the Python runtime, and caches.
+
+No paid voice subscription, API key, or cloud speech account is required. Ollama is not used by this implementation.
+
+## Install and launch
+
+```powershell
+git clone https://github.com/bobbyjayblack/llm-101.git
+cd llm-101
+.\start.bat
+```
+
+First setup creates an isolated Python environment, installs CUDA PyTorch and speech dependencies, downloads the pinned Qwen models and the word-alignment model, and generates three original synthetic narrator references. Allow several minutes for setup and additional time for the initial course audio preparation.
+
+`start.bat` starts the audio service and web server, waits for readiness, and opens the default browser at **http://127.0.0.1:4173**. A background worker prepares missing Claire recordings and word timings. You can use the course while preparation continues. Expand the sidebar to see preparation progress.
+
+On later visits, double-click `start.bat`. Downloaded models, saved voices, recordings, and timings are reused. Starting again does not create duplicate launcher-managed services.
+
+## Stop and resume
+
+- **Stop in the player** stops the current reading.
+- **Pause / Resume** holds and continues the audio position.
+- **stop.bat** stops the background preparation worker and both services, releasing the audio model's GPU memory.
+
+Completed recordings and timings survive stopping. The next start resumes missing preparation. These scripts manage only this project's processes; they leave Ollama and unrelated applications alone.
+
+The web server uses `127.0.0.1:4173`; the Python audio service uses `127.0.0.1:4174`. Both bind to loopback. The launcher does not change your system-wide PowerShell execution policy.
+
+## Update the course
+
+Stop the services, pull the latest changes, and start again:
+
+```powershell
+.\stop.bat
+git pull --ff-only origin main
+.\start.bat
+```
+
+Refresh the browser after an update. Preserve any changes you made to tracked source files before pulling. Notes and progress live in browser storage; use **Download notes & progress** for a portable copy.
+
+## Browser voices without the local AI runtime
+
+Node.js alone can serve the course:
+
+```powershell
+npm.cmd start
+```
+
+Open http://127.0.0.1:4173 and choose **Browser voices** in Reading & audio settings. Stop this foreground server with Ctrl+C in its terminal. Browser voices depend on your browser and operating system and may use network services.
+
+Next: [Narration and word underlining](https://github.com/bobbyjayblack/llm-101/wiki/Narration-and-word-underlining).
