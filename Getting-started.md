@@ -52,4 +52,4 @@ npm.cmd start
 
 Open http://127.0.0.1:4173 and choose **Browser voices** in Reading & audio settings. Stop this foreground server with Ctrl+C in its terminal. Browser voices depend on your browser and operating system and may use network services.
 
-Next: [Narration and word underlining](https://github.com/bobbyjayblack/llm-101/wiki/Narration-and-word-underlining).
+Next: [Curriculum and labs](https://github.com/bobbyjayblack/llm-101/wiki/Curriculum-and-labs) and [Narration and word underlining](https://github.com/bobbyjayblack/llm-101/wiki/Narration-and-word-underlining).

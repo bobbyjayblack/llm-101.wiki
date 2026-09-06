@@ -6,7 +6,8 @@ The frontend is plain HTML, CSS, and JavaScript, with no build step or Node runt
 
 | Files | Responsibility |
 | --- | --- |
-| `course.js` | Six lessons and training mathematics |
+| `course.js` | Thirty lessons in thirteen units and training mathematics |
+| `labs.js`, `labs.mjs` | Shared local exercises and command-line runner |
 | `app.js`, `narration.js` | Course interaction, playback, timing, and word ranges |
 | `index.html`, `style.css` | Interface and themes |
 | `server.mjs` | Local web server and audio proxy |
@@ -47,7 +48,9 @@ Wait for background preparation to finish before the inventory checks. Test arti
 
 ## Recorded verification
 
-The September 6, 2026 checks on the development machine included:
+The full-curriculum update passed 19 Node tests and 9 Python tests. The browser suite checked all 30 lessons, both scenarios in each of 13 labs, quiz explanations, cross-unit navigation, original and new notes, review persistence, keyboard unit selection, 36 px light/24 px dark settings, and mobile overflow. Real local playback, pause/resume/stop, and word underlining were also checked. `checks/new-content-audio.mjs` exercises a new lesson and lab instruction with actual Qwen audio.
+
+The expanded 757-clip plan is being prepared locally in the background. A complete acoustic/intelligibility sweep of the expanded course has not been performed. The following measurements belong to the **earlier six-lesson inventory**, not the full 30-lesson course:
 
 - 10 Node tests and 9 Python tests passing.
 - All 127 Claire clips served as valid cached WAVs.

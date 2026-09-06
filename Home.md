@@ -1,28 +1,24 @@
 # LLM 101 — AI, understood
 
-LLM 101 is a local, audio-first introduction to AI systems. It combines six lessons, a small training experiment, explained quizzes, self-check prompts, notes, and saved progress. Large text and synchronized narration support learning at your own pace.
+LLM 101 is a local, audio-first course in AI systems. All 13 curriculum units are available as 30 lessons and 13 runnable labs, with explained quizzes, self-check criteria, spaced recall prompts, notes, and saved progress. Large text and synchronized narration support learning at your own pace.
 
 ## Start here
 
 - [Getting started](https://github.com/bobbyjayblack/llm-101/wiki/Getting-started): install, launch, stop, and update the course.
+- [Curriculum and labs](https://github.com/bobbyjayblack/llm-101/wiki/Curriculum-and-labs): all units, lesson titles, and runnable exercises.
 - [Narration and word underlining](https://github.com/bobbyjayblack/llm-101/wiki/Narration-and-word-underlining): voices, 1.3× playback, prepared audio, and synchronized words.
 - [Troubleshooting](https://github.com/bobbyjayblack/llm-101/wiki/Troubleshooting): startup, audio, word timing, and saved notes.
 - [Development and verification](https://github.com/bobbyjayblack/llm-101/wiki/Development-and-verification): architecture, source files, tests, and measured results.
 
 ## What is available
 
-1. The model and the system
-2. Training versus inference
-3. How language becomes an answer
-4. Data and evaluation
-5. Video super-resolution
-6. Connect the pieces
+Choose **Course unit** in the sidebar to move from the original six introductory lessons through mathematics, neural networks, data preparation, language modeling, training, adaptation, inference, retrieval, speech, multimodal systems, production reliability, and the capstone. Next and Previous cross unit boundaries. Existing notes and bookmarks for the original lessons are preserved.
 
 The default narrator is Claire, with a soft tone, a subtle whimsical lilt, and connected speech. Playback defaults to **1.3×**. Spoken words receive an **underline matching the text color**, without a colored word background or a text-color change. The active passage retains its separate passage indicator.
 
-Claire's 127 course clips and their word timings are prepared automatically on the local machine. Saved clips play quickly; first-time generation takes longer. Recordings and model weights are downloaded or generated during setup, not included in the Git repository.
+Claire's expanded course recordings and word timings are prepared automatically on the local machine. The current inventory contains 757 clips, including 451 lesson-reading segments. Saved clips play quickly; first-time generation takes longer, and full-course preparation continues in the background. Recordings and model weights are downloaded or generated during setup, not included in the Git repository.
 
-The broader curriculum and a conversational AI tutor are future work. Quiz feedback is authored, and lesson completion is self-reviewed rather than an AI assessment.
+The capstone provides a working bounded extractive assistant with source evidence, a trace, and narration. A generative conversational tutor remains future work. Quiz feedback is authored, and lesson completion is self-reviewed rather than an AI assessment. The labs use small inspectable computations; they do not train production-scale models.
 
 ## Project and license
 
