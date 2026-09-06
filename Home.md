@@ -1,4 +1,4 @@
-# LLM 101 — AI, understood
+# LLM 101
 
 LLM 101 is a local, audio-first course in AI systems. All 13 curriculum units are available as 30 lessons and 13 runnable labs, with explained quizzes, self-check criteria, spaced recall prompts, notes, and saved progress. Large text and synchronized narration support learning at your own pace.
 
@@ -12,7 +12,7 @@ LLM 101 is a local, audio-first course in AI systems. All 13 curriculum units ar
 
 ## What is available
 
-Choose **Course unit** in the sidebar to move from the original six introductory lessons through mathematics, neural networks, data preparation, language modeling, training, adaptation, inference, retrieval, speech, multimodal systems, production reliability, and the capstone. Next and Previous cross unit boundaries. Existing notes and bookmarks for the original lessons are preserved.
+Expand a heading in **Course units** in the sidebar to move from the original six introductory lessons through mathematics, neural networks, data preparation, language modeling, training, adaptation, inference, retrieval, speech, multimodal systems, production reliability, and the capstone. Next and Previous cross unit boundaries. Existing notes and bookmarks for the original lessons are preserved.
 
 The default narrator is Claire, with a soft tone, a subtle whimsical lilt, and connected speech. Playback defaults to **1.3×**. Spoken words receive an **underline matching the text color**, without a colored word background or a text-color change. The active passage retains its separate passage indicator.
 

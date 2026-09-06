@@ -26,7 +26,9 @@ Acoustic boundaries are estimates, especially for numbers, acronyms, and unusual
 
 ## Prepare audio for quick playback
 
-The launcher automatically prepares Claire's course narration: currently **757 unique clips**, including all **451 lesson-reading segments** first, followed by static practice, feedback, recall prompts, lab instructions, explanations, default scenario results, and previews. It also saves word timings. Already saved recordings bypass the speech model's generation queue, and the player fetches the next segment ahead of time. The expanded course takes substantially longer to prepare than the original six lessons; the sidebar reports progress for the current content inventory.
+Use the audio icon immediately left of the settings cogwheel to open **Audio preparation** at the top of Reading & audio settings. This section contains background progress and **Prepare lesson audio**. The lesson's playback status is shown beneath its numbered heading in the main reading area, including when the sidebar is compact.
+
+The launcher automatically prepares Claire's course narration: currently **757 unique clips**, including all **451 lesson-reading segments** first, followed by static practice, feedback, recall prompts, lab instructions, explanations, default scenario results, and previews. It also saves word timings. Already saved recordings bypass the speech model's generation queue, and the player fetches the next segment ahead of time. The expanded course takes substantially longer to prepare than the original six lessons; the Audio preparation section in settings reports progress for the current content inventory.
 
 For a particular lesson or another narrator, select **Prepare lesson audio**. It prepares reading, practice, and lab recordings and word timings and can be canceled. Selecting Play or changing lessons or voices cancels this manual preparation. Read-aloud controls are available for lab instructions, results, explanations, and spaced recall prompts.
 

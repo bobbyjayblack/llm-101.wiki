@@ -16,7 +16,7 @@ cd llm-101
 
 First setup creates an isolated Python environment, installs CUDA PyTorch and speech dependencies, downloads the pinned Qwen models and the word-alignment model, and generates three original synthetic narrator references. Allow several minutes for setup and additional time for the initial course audio preparation.
 
-`start.bat` starts the audio service and web server, waits for readiness, and opens the default browser at **http://127.0.0.1:4173**. A background worker prepares missing Claire recordings and word timings. You can use the course while preparation continues. Expand the sidebar to see preparation progress.
+`start.bat` starts the audio service and web server, waits for readiness, and opens the default browser at **http://127.0.0.1:4173**. A background worker prepares missing Claire recordings and word timings. You can use the course while preparation continues. Use the audio icon immediately left of the settings cogwheel to see preparation progress in Reading & audio settings.
 
 On later visits, double-click `start.bat`. Downloaded models, saved voices, recordings, and timings are reused. Starting again does not create duplicate launcher-managed services.
 
@@ -44,7 +44,11 @@ Refresh the browser after an update. Restarting loads the current server modules
 
 ## Work through a lesson
 
-Choose **Course unit** in the sidebar, then a lesson. Next and Previous also move across unit boundaries. Read or listen, predict the lab result, run both scenarios, and compare your explanation with the quiz feedback and self-check criteria. Save useful results in your notes: lab controls and results reset when you change lessons.
+The header reads **LLM 101**. The arrow icon immediately to its left toggles the compact sidebar, with accessible Collapse sidebar / Expand sidebar labels. All 13 unit headings are listed; clicking one expands its lessons beneath it and keeps the other units in order below. Opening another unit collapses the previous list. Enter and Space operate unit buttons; Tab reaches the expanded lessons.
+
+Expanding a unit scrolls the current lesson to the top without changing the selected lesson or saved passage. Select a lesson to open it. The numbered lesson title and reading status appear beneath the unit/lesson metadata. Next and Previous automatically expand the matching unit.
+
+Expand a heading in **Course units** in the sidebar, then a lesson. Next and Previous also move across unit boundaries. Read or listen, predict the lab result, run both scenarios, and compare your explanation with the quiz feedback and self-check criteria. Save useful results in your notes: lab controls and results reset when you change lessons.
 
 **Mark lesson reviewed** saves your review date; it does not automatically grade your explanation or unlock another lesson. Use the recall prompts after three days and one week. The app does not record spoken recaps or send reminders; typing and operating-system dictation can populate the notes field.
 

@@ -51,6 +51,10 @@ Wait for background preparation to finish before the inventory checks. Test arti
 
 ## Documentation maintenance
 
+The user command **release** authorizes reviewing pending changes, running appropriate checks, updating documentation, committing and pushing the application to `main`, and updating and pushing this wiki to `master`. Verify both remote commits before reporting completion. This convention is saved in AGENTS.md.
+
+The interface release replaces the unit dropdown with expandable lesson lists, moves reading status into the lesson, places audio preparation in settings with a header shortcut, and adds the compact-sidebar icon beside the LLM 101 title. All 19 Node tests and both browser suites passed again, covering navigation, keyboard controls, compact mode, scrolling, preparation cancellation, playback, notes, and viewport overflow.
+
 README.md describes running and using the implemented course. COURSE-DESIGN.md separates current exercises from accessibility targets and future extensions. VERIFICATION.md records checks with their date and scope. The wiki is a separate Git repository at `https://github.com/bobbyjayblack/llm-101.wiki.git`, on `master`; the application repository uses `main`. Updating or pushing one does not update the other.
 
 When changing lessons or labs, keep the curriculum page, learner instructions, and narration inventory descriptions consistent. Preserve the original indices for notes and bookmarks. Keep historical measurements labeled by their original inventory, and check local Markdown links and the published wiki pages after a documentation release.

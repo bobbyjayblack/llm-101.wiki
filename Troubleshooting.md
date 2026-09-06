@@ -28,7 +28,7 @@ If a lab answer says no supporting evidence, try a question about notes, trainin
 
 ## Reading starts slowly
 
-Expand the sidebar and check preparation progress. Initial synthesis takes longer than replaying a saved clip. Let the background Claire preparation finish or use **Prepare lesson audio** for the selected narrator.
+Open Audio preparation using the audio icon left of the settings cogwheel and check preparation progress. Initial synthesis takes longer than replaying a saved clip. Let the background Claire preparation finish or use **Prepare lesson audio** for the selected narrator.
 
 Preparation status is recorded in `.service/prerender-claire.json`; worker errors appear in `.service/prerender-stderr.log`. If the worker has exited with an error, run `start.bat` again to retry. Completed recordings are reused.
 

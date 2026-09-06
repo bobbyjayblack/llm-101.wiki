@@ -1,6 +1,8 @@
 # Curriculum and labs
 
-Choose **Course unit** in the sidebar, then a lesson. **Next lesson** and **Previous lesson** also cross unit boundaries. Original notes, answers, review dates, and passage bookmarks remain attached to the original six lessons.
+The header is labeled **LLM 101**. Its leftmost arrow icon toggles the compact sidebar; the icon's tooltip and accessible label switch between Collapse sidebar and Expand sidebar.
+
+All 13 **Course units** appear in the sidebar. Click a unit to expand its lessons directly underneath; the other unit headings remain in order below. Opening another unit collapses the previous list, and clicking an expanded unit collapses it. Select a lesson to open it. Expanding a unit scrolls the current lesson to the top without changing your reading position or notes. The numbered lesson title and reading status appear directly beneath the unit/lesson line. **Next lesson** and **Previous lesson** cross unit boundaries and expand the matching unit automatically. Unit buttons support Enter and Space; Tab reaches the expanded lessons. Original notes, answers, review dates, and passage bookmarks remain attached to the original six lessons.
 
 | Unit | Lessons | Runnable lab |
 | --- | --- | --- |
