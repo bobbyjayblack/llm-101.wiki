@@ -28,7 +28,9 @@ node labs.mjs 3 1
 node labs.mjs 13 0 Where do notes save?
 ```
 
-Arguments are unit number (1–13), scenario (0 or 1), and an optional question. Edit `labs.js` to extend the examples, then run `npm test`. The speech latency inputs and large-model memory budgets are illustrative calculations, not measured performance. The nonlinear network and low-rank fitting exercises perform actual local optimization.
+Arguments are unit number (1–13), scenario (0 or 1), and an optional question used by units 9 and 13. Invalid units, scenarios, and questions longer than 500 characters are rejected. Edit `labs.js` to extend the examples, then run `npm test`. The speech latency inputs and large-model memory budgets are illustrative calculations, not measured performance. The nonlinear network and low-rank fitting exercises perform actual local optimization.
+
+A study session can follow this sequence: read the lesson, predict and run both lab scenarios, check the quiz explanation, then explain the mechanism in the notes field using the self-check criteria. **Mark lesson reviewed** records your own review; it neither grades an oral answer nor unlocks another lesson. Return after three days and one week using the recall prompt. Labs reset when you change lessons; record results you want to retain in your notes.
 
 
 ## 1. Orientation and the complete system

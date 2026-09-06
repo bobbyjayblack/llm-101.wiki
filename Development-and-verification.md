@@ -35,6 +35,7 @@ With both services running:
 .venv\Scripts\python.exe checks\audio-smoke.py
 npm.cmd run test:browser
 node checks/playback-latency.mjs
+node checks/new-content-audio.mjs
 ```
 
 The browser integration check requires Google Chrome and the Playwright development dependency. For the complete prepared Claire inventory:
@@ -45,6 +46,14 @@ node checks/verify-word-timings.mjs
 ```
 
 Wait for background preparation to finish before the inventory checks. Test artifacts are written under `.service/` and are not committed.
+
+`npm run test:browser` runs both the original real-playback checks and the full-curriculum navigation/lab suite. `checks/new-content-audio.mjs` separately checks actual unit-2 lesson and lab-instruction audio, timed word underlining, and pause/resume/stop; uncached clips can take time to synthesize. Read the preparation endpoint described in [Troubleshooting](https://github.com/bobbyjayblack/llm-101/wiki/Troubleshooting) to distinguish narrator readiness from a completed inventory.
+
+## Documentation maintenance
+
+README.md describes running and using the implemented course. COURSE-DESIGN.md separates current exercises from accessibility targets and future extensions. VERIFICATION.md records checks with their date and scope. The wiki is a separate Git repository at `https://github.com/bobbyjayblack/llm-101.wiki.git`, on `master`; the application repository uses `main`. Updating or pushing one does not update the other.
+
+When changing lessons or labs, keep the curriculum page, learner instructions, and narration inventory descriptions consistent. Preserve the original indices for notes and bookmarks. Keep historical measurements labeled by their original inventory, and check local Markdown links and the published wiki pages after a documentation release.
 
 ## Recorded verification
 

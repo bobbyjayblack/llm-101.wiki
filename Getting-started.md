@@ -40,7 +40,13 @@ git pull --ff-only origin main
 .\start.bat
 ```
 
-Refresh the browser after an update. Preserve any changes you made to tracked source files before pulling. Notes and progress live in browser storage; use **Download notes & progress** for a portable copy.
+Refresh the browser after an update. Restarting loads the current server modules and narration inventory. Preserve any changes you made to tracked source files before pulling. Notes and progress live in browser storage; use **Download notes & progress** for a portable text copy. The app does not currently import that export.
+
+## Work through a lesson
+
+Choose **Course unit** in the sidebar, then a lesson. Next and Previous also move across unit boundaries. Read or listen, predict the lab result, run both scenarios, and compare your explanation with the quiz feedback and self-check criteria. Save useful results in your notes: lab controls and results reset when you change lessons.
+
+**Mark lesson reviewed** saves your review date; it does not automatically grade your explanation or unlock another lesson. Use the recall prompts after three days and one week. The app does not record spoken recaps or send reminders; typing and operating-system dictation can populate the notes field.
 
 ## Browser voices without the local AI runtime
 

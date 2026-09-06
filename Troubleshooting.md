@@ -20,6 +20,12 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\setup-audio.ps1
 
 Setup may need an internet connection to download missing files. Browser voices remain an optional fallback.
 
+## New lessons or labs do not appear after updating
+
+Stop the services, pull the current `main` branch, start again, and refresh the browser. Updating source files while the previous server is still running can leave its module allowlist or audio-plan status out of date. Choose **Course unit** to see all 13 units; only the selected unit's lessons appear in the sidebar.
+
+If a lab answer says no supporting evidence, try a question about notes, training, or speech in units 9 or 13. The assistant searches a small authored collection using lexical matching. It does not ask Ollama or an external model to answer arbitrary questions. Record useful results in the notes field before navigating away.
+
 ## Reading starts slowly
 
 Expand the sidebar and check preparation progress. Initial synthesis takes longer than replaying a saved clip. Let the background Claire preparation finish or use **Prepare lesson audio** for the selected narrator.
@@ -27,6 +33,14 @@ Expand the sidebar and check preparation progress. Initial synthesis takes longe
 Preparation status is recorded in `.service/prerender-claire.json`; worker errors appear in `.service/prerender-stderr.log`. If the worker has exited with an error, run `start.bat` again to retry. Completed recordings are reused.
 
 New text, a different voice, and dynamic experiment results can still require generation after the static course has been prepared.
+
+**Local narrator is ready** means the speech service is available. It does not mean every course clip is already cached. With the web service running, check the current plan in PowerShell:
+
+```powershell
+Invoke-RestMethod http://127.0.0.1:4173/api/audio/preparation
+```
+
+`rendering` includes completed and total segments; `ready` means the worker finished that plan. `error` means inspect the worker log and retry startup. `not-started` means no progress record matches the current server's plan. Changed course content creates a new plan while reusing unchanged recordings. Run the full inventory verification scripts only after preparation is ready.
 
 ## Words are not underlined
 
