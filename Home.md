@@ -22,6 +22,8 @@ The capstone provides a working bounded extractive assistant with source evidenc
 
 ## Project and license
 
+The bottom of the [README](https://github.com/bobbyjayblack/llm-101/blob/main/README.md) now includes an explicitly SEO-oriented overview and learner FAQ covering the curriculum, local labs, narration, accessibility features, and noncommercial license. The public repository and wiki are the project's discoverable resources; the loopback app is local to each learner's computer. This documentation update does not submit pages to search engines or establish a measured ranking improvement.
+
 [Source repository](https://github.com/bobbyjayblack/llm-101) · [README](https://github.com/bobbyjayblack/llm-101/blob/main/README.md) · [Course design](https://github.com/bobbyjayblack/llm-101/blob/main/COURSE-DESIGN.md)
 
 Free of charge for noncommercial use, modification, and sharing under the [LLM 101 Noncommercial License](https://github.com/bobbyjayblack/llm-101/blob/main/LICENSE.md). Commercial exploitation and monetization are prohibited. The project is source-available with a noncommercial restriction. Third-party models and packages retain their [own licenses](https://github.com/bobbyjayblack/llm-101/blob/main/THIRD-PARTY.md).
