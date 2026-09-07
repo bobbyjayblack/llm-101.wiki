@@ -61,9 +61,13 @@ When changing lessons or labs, keep the curriculum page, learner instructions, a
 
 ## Recorded verification
 
+The bookmark/equation release passed 20 Node tests and both browser suites. Coverage includes equation placement and read controls, complete audio-plan text coverage, direct lesson links overriding saved progress, fresh-context deep links, Back/Forward, reload, and invalid-number fallback. The collapsed overview was separately checked for default state, notes-export visibility, and keyboard operation. A real equation narration check verified word underlining and pause/resume/stop. Narrow-screen large-text controls now use a two-row header.
+
+The following full-curriculum implementation results predate the added equations and URL navigation:
+
 The full-curriculum update passed 19 Node tests and 9 Python tests. The browser suite checked all 30 lessons, both scenarios in each of 13 labs, quiz explanations, cross-unit navigation, original and new notes, review persistence, keyboard unit selection, 36 px light/24 px dark settings, and mobile overflow. Real local playback, pause/resume/stop, and word underlining were also checked. `checks/new-content-audio.mjs` exercises a new lesson and lab instruction with actual Qwen audio.
 
-The expanded 757-clip plan is being prepared locally in the background. A complete acoustic/intelligibility sweep of the expanded course has not been performed. The following measurements belong to the **earlier six-lesson inventory**, not the full 30-lesson course:
+The expanded 815-clip plan is being prepared locally in the background. A complete acoustic/intelligibility sweep of the expanded course has not been performed. The following measurements belong to the **earlier six-lesson inventory**, not the full 30-lesson course:
 
 - 10 Node tests and 9 Python tests passing.
 - All 127 Claire clips served as valid cached WAVs.

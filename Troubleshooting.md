@@ -22,7 +22,7 @@ Setup may need an internet connection to download missing files. Browser voices 
 
 ## New lessons or labs do not appear after updating
 
-Stop the services, pull the current `main` branch, start again, and refresh the browser. Updating source files while the previous server is still running can leave its module allowlist or audio-plan status out of date. Choose **Course unit** to see all 13 units; only the selected unit's lessons appear in the sidebar.
+Stop the services, pull the current `main` branch, start again, and refresh the browser. Updating source files while the previous server is still running can leave its module allowlist or audio-plan status out of date. All 13 **Course units** are listed in the sidebar; expand a heading to see its lessons.
 
 If a lab answer says no supporting evidence, try a question about notes, training, or speech in units 9 or 13. The assistant searches a small authored collection using lexical matching. It does not ask Ollama or an external model to answer arbitrary questions. Record useful results in the notes field before navigating away.
 
@@ -52,6 +52,8 @@ Invoke-RestMethod http://127.0.0.1:4173/api/audio/preparation
 The underline intentionally disappears during longer pauses. A newly generated clip can start before alignment finishes; audio remains available while timings are prepared. The current style is an underline matching the text color, with no colored word background.
 
 ## Notes or progress appear missing
+
+A URL containing `?lesson=N` intentionally opens that lesson instead of your previously saved lesson. Open the base address to resume the saved lesson. Invalid lesson numbers fall back to saved progress. The **Download notes & progress** button is inside **Course Overview So Far** below the lesson; expand that section to access it.
 
 Notes and progress are stored in the browser/profile and origin where you used the course. Use the same browser and address consistently; `localhost` and `127.0.0.1` have separate browser storage. Clearing browser data removes saved notes and progress. Use **Download notes & progress** to keep a portable copy.
 

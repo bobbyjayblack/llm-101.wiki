@@ -44,6 +44,10 @@ Refresh the browser after an update. Restarting loads the current server modules
 
 ## Work through a lesson
 
+Lessons have bookmarkable local URLs such as `http://127.0.0.1:4173/?lesson=7`. Selecting a lesson or using Next/Previous changes the address and tab title. Back and Forward restore the corresponding lesson. Copy a lesson link or open it in a new tab from the sidebar. A valid URL overrides your last saved lesson; the base address resumes saved progress. The local course must be running for these bookmarks to work.
+
+Scientific examples include equation cards with symbol definitions and a **Read equation** button. **Play lesson** reads the main teaching paragraphs; the equation button reads the detailed notation explanation. Below each lesson, **Course Overview So Far** is collapsed by default. Expand it to find course progress, weekly rhythm, **Download notes & progress**, scope, and references.
+
 The header reads **LLM 101**. The arrow icon immediately to its left toggles the compact sidebar, with accessible Collapse sidebar / Expand sidebar labels. All 13 unit headings are listed; clicking one expands its lessons beneath it and keeps the other units in order below. Opening another unit collapses the previous list. Enter and Space operate unit buttons; Tab reaches the expanded lessons.
 
 Expanding a unit scrolls the current lesson to the top without changing the selected lesson or saved passage. Select a lesson to open it. The numbered lesson title and reading status appear beneath the unit/lesson metadata. Next and Previous automatically expand the matching unit.

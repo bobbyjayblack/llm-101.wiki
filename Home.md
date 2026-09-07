@@ -12,11 +12,13 @@ LLM 101 is a local, audio-first course in AI systems. All 13 curriculum units ar
 
 ## What is available
 
+Lessons now support bookmarkable URLs and browser Back/Forward navigation. Twenty-eight equation cards across 22 lessons pair scientific notation with spoken definitions. The shared end-of-lesson material is grouped under **Course Overview So Far**, collapsed by default. See [Curriculum and labs](https://github.com/bobbyjayblack/llm-101/wiki/Curriculum-and-labs) for usage details.
+
 Expand a heading in **Course units** in the sidebar to move from the original six introductory lessons through mathematics, neural networks, data preparation, language modeling, training, adaptation, inference, retrieval, speech, multimodal systems, production reliability, and the capstone. Next and Previous cross unit boundaries. Existing notes and bookmarks for the original lessons are preserved.
 
 The default narrator is Claire, with a soft tone, a subtle whimsical lilt, and connected speech. Playback defaults to **1.3×**. Spoken words receive an **underline matching the text color**, without a colored word background or a text-color change. The active passage retains its separate passage indicator.
 
-Claire's expanded course recordings and word timings are prepared automatically on the local machine. The current inventory contains 757 clips, including 451 lesson-reading segments. Saved clips play quickly; first-time generation takes longer, and full-course preparation continues in the background. Recordings and model weights are downloaded or generated during setup, not included in the Git repository.
+Claire's expanded course recordings and word timings are prepared automatically on the local machine. The current inventory contains 815 clips, including 451 lesson-reading segments. Saved clips play quickly; first-time generation takes longer, and full-course preparation continues in the background. Recordings and model weights are downloaded or generated during setup, not included in the Git repository.
 
 The capstone provides a working bounded extractive assistant with source evidence, a trace, and narration. A generative conversational tutor remains future work. Quiz feedback is authored, and lesson completion is self-reviewed rather than an AI assessment. The labs use small inspectable computations; they do not train production-scale models.
 
