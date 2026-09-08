@@ -9,6 +9,7 @@ LLM 101 is a local, audio-first course in AI systems. All 13 curriculum units ar
 - [Narration and word underlining](https://github.com/bobbyjayblack/llm-101/wiki/Narration-and-word-underlining): voices, 1.3× playback, prepared audio, and synchronized words.
 - [Troubleshooting](https://github.com/bobbyjayblack/llm-101/wiki/Troubleshooting): startup, audio, word timing, and saved notes.
 - [Development and verification](https://github.com/bobbyjayblack/llm-101/wiki/Development-and-verification): architecture, source files, tests, and measured results.
+- [University LLM course research](https://github.com/bobbyjayblack/llm-101/wiki/University-LLM-course-research): 11 class dossiers, 12 book dossiers, chapter-access tiers, and student-review limits.
 
 ## What is available
 
@@ -21,6 +22,8 @@ The default narrator is Claire, with a soft tone, a subtle whimsical lilt, and c
 Claire's expanded course recordings and word timings are prepared automatically on the local machine. The current inventory contains 815 clips, including 451 lesson-reading segments. Saved clips play quickly; first-time generation takes longer, and full-course preparation continues in the background. Recordings and model weights are downloaded or generated during setup, not included in the Git repository.
 
 The capstone provides a working bounded extractive assistant with source evidence, a trace, and narration. A generative conversational tutor remains future work. Quiz feedback is authored, and lesson completion is self-reviewed rather than an AI assessment. The labs use small inspectable computations; they do not train production-scale models.
+
+The current course also makes the research-to-engineering path visible: lesson metadata and readings point learners to prerequisites and success checks; deterministic labs expose tokenization, scaled causal attention, seeded decoding, adaptation capacity, retrieval provenance, adversarial decisions, and rollback. Lab narration is concise while full structured traces remain available for inspection. Changing a lab input or scenario stops active narration and clears stale output.
 
 ## Project and license
 

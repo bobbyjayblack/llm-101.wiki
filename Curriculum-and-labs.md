@@ -26,7 +26,11 @@ All 13 **Course units** appear in the sidebar. Click a unit to expand its lesson
 | 12. Reliable production systems | 27–28 | Acceptance cases, tail latency, and stale-cache failure |
 | 13. Capstone and oral defense | 29–30 | Query, narrate, evaluate, and defend an extractive assistant |
 
-Each unit includes two lab scenarios, instructions, expected results, troubleshooting, and readable source. Predict before selecting **Run lab**; compare the result with the explanation and use the lesson's oral criteria to assess your understanding. Lab instructions, results, explanations, and recall prompts have read-aloud controls. Queries in units 9 and 13 use a small authored collection and lexical matching; unknown questions can return no evidence.
+Each unit includes two lab scenarios, instructions, expected results, troubleshooting, and readable source. Predict before selecting **Run lab**; compare the result with the explanation and use the lesson's oral criteria to assess your understanding. Lab instructions, results, explanations, and recall prompts have read-aloud controls. Lesson guides expose prerequisites, suggested study time, readings, evidence tier, and a success check; the original six lessons retain authored recall prompts, notes, and bookmarks. Queries in units 9 and 13 use a small authored collection with lexical and deterministic fixed-vector ranking; unknown questions can return no evidence.
+
+The research-informed labs are deterministic and inspectable. The language-modeling lab exposes token IDs, subword boundaries, unknown handling, embedding lookup, next-token targets, and a small learned comparison. Its decoder trace shows token-plus-position inputs, Q/K/V tensors, raw and `1/sqrt(d_k)` scaled scores, causal masking, attention, residual and normalization steps, MLP output, and logits. The adaptation lab compares LoRA with an independent full-rank closed-form capacity baseline, while the serving lab uses seeded top-k/top-p sampling and labels memory, throughput, and quality values as calculations or fixed proxies.
+
+The retrieval lab compares lexical and fixed-vector rankings, reranks with evidence coverage, admits only eligible authored source snapshots, carries source version through answer, source spans, and cache traces, and uses freshness only as an equal-relevance tie-break. It includes a visible abstention path. Reliability fixtures cover prompt injection, malformed tools, unsupported citations, canary release, cache invalidation, and rollback. Lab results present concise canonical narration; expandable details retain the complete structured JSON trace. Editing a lab query or scenario clears the old result and stops active narration/highlighting.
 
 The same exercises run from the repository without Python or a downloaded language model:
 
@@ -86,7 +90,7 @@ Lab: **Audit a split manifest**. Count shared source groups and duplicate texts 
 - Lesson 13: Train a tiny language model
 - Lesson 14: Attention and transformer architecture
 
-Lab: **Learn counts and inspect attention**. Inspect fox transition counts, compute smoothed probabilities, and compare the attention weight assigned to the future position.
+Lab: **Learn counts and inspect attention**. Inspect token and embedding artifacts, fox transition counts, smoothed probabilities, a tiny learned probe, and the full causal decoder trace. Compare raw and scaled attention and verify that the causal mask gives future positions zero probability.
 
 [Optional reference](https://arxiv.org/abs/1706.03762)
 
@@ -104,7 +108,7 @@ Lab: **Budget and resume training**. Calculate effective batch and parameter-sta
 - Lesson 17: Supervised adaptation and low-rank updates
 - Lesson 18: Preferences, rewards, and distillation
 
-Lab: **Learn a low-rank adaptation**. Fit a rank-one update while keeping the base matrix fixed. Compare residual errors and factor sizes. Explain the two illustrative preference-loss values.
+Lab: **Learn a low-rank adaptation**. Fit a rank-one update while keeping the base matrix fixed. Compare its residual error and factor size with an independent full-rank fit, then inspect supervised and preference objective values plus the reward-hacking fixture.
 
 [Optional reference](https://arxiv.org/abs/2106.09685)
 
@@ -113,7 +117,7 @@ Lab: **Learn a low-rank adaptation**. Fit a rank-one update while keeping the ba
 - Lesson 19: Decoding, context, and the KV cache
 - Lesson 20: Quantization, batching, and serving tradeoffs
 
-Lab: **Estimate cache memory and quantize weights**. Reconstruct the key-value memory formula. Compare original and quantized weights and calculate the reconstruction error.
+Lab: **Estimate cache memory and quantize weights**. Reconstruct the key-value memory formula, inspect a seeded sampling probe, and compare three serving configurations. Compare original and quantized weights and calculate reconstruction error; label estimates and fixed proxies clearly.
 
 [Optional reference](https://arxiv.org/abs/2211.17192)
 
@@ -122,7 +126,7 @@ Lab: **Estimate cache memory and quantize weights**. Reconstruct the key-value m
 - Lesson 21: Retrieval, evidence, and grounded answers
 - Lesson 22: Tools, agents, and failure recovery
 
-Lab: **Retrieve evidence with a bounded workflow**. Ask about notes, training, or speech, then ask an unrelated question. Inspect ranked sources, the returned extract, and the bounded trace.
+Lab: **Retrieve evidence with a bounded workflow**. Ask about notes, training, or speech, then ask an unrelated or unsafe question. Compare lexical/vector/reranked sources, inspect evidence spans, source version eligibility and freshness, and verify coherent provenance, abstention, and bounded actions.
 
 [Optional reference](https://arxiv.org/abs/2005.11401)
 
@@ -149,7 +153,7 @@ Lab: **Align moving evidence before aggregation**. Read the arrays aloud, predic
 - Lesson 27: Evaluation that changes engineering decisions
 - Lesson 28: Observability, caching, and controlled releases
 
-Lab: **Run acceptance cases and invalidate a cache**. Inspect every fixture, compute the nearest-rank percentile, and trace a source update through the cache.
+Lab: **Run acceptance cases and invalidate a cache**. Inspect prompt-injection, malformed-tool, and unsupported-citation fixtures, compute the nearest-rank percentile, and trace canary, rollback, and source-cache invalidation decisions.
 
 [Optional reference](https://arxiv.org/abs/1810.03993)
 
@@ -158,6 +162,6 @@ Lab: **Run acceptance cases and invalidate a cache**. Inspect every fixture, com
 - Lesson 29: Build the inspectable teaching assistant
 - Lesson 30: Oral defense, transfer, and maintenance
 
-Lab: **Defend a working teaching assistant**. Run answerable, unanswerable, and adversarial queries. Use Read lab result, test interruption, and write the architecture, evidence, evaluation, and rollback record.
+Lab: **Defend a working teaching assistant**. Run answerable, unanswerable, and adversarial queries. Use Read lab result, test interruption, inspect the full JSON trace, and write the architecture, evidence, evaluation, provenance, and rollback record. Track A fixed-vector/reranked retrieval is optional; Track B local generation remains future work.
 
 [Optional reference](https://github.com/bobbyjayblack/llm-101/blob/main/VERIFICATION.md)

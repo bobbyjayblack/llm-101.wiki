@@ -52,7 +52,7 @@ The header reads **LLM 101**. The arrow icon immediately to its left toggles the
 
 Expanding a unit scrolls the current lesson to the top without changing the selected lesson or saved passage. Select a lesson to open it. The numbered lesson title and reading status appear beneath the unit/lesson metadata. Next and Previous automatically expand the matching unit.
 
-Expand a heading in **Course units** in the sidebar, then a lesson. Next and Previous also move across unit boundaries. Read or listen, predict the lab result, run both scenarios, and compare your explanation with the quiz feedback and self-check criteria. Save useful results in your notes: lab controls and results reset when you change lessons.
+Expand a heading in **Course units** in the sidebar, then a lesson. Next and Previous also move across unit boundaries. Read or listen, inspect the lesson guide and readings, predict the lab result, run both scenarios, and compare your explanation with the quiz feedback and self-check criteria. Save useful results in your notes: lab controls and results reset when you change lessons. Lab traces are small deterministic teaching fixtures; expandable details expose the full structured output while narration reads a concise canonical summary. Changing a query or scenario stops active lab-result narration and clears stale highlighting.
 
 **Mark lesson reviewed** saves your review date; it does not automatically grade your explanation or unlock another lesson. Use the recall prompts after three days and one week. The app does not record spoken recaps or send reminders; typing and operating-system dictation can populate the notes field.
 

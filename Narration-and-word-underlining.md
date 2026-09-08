@@ -32,9 +32,9 @@ Use the audio icon immediately left of the settings cogwheel to open **Audio pre
 
 The launcher automatically prepares Claire's course narration: currently **815 unique clips**, including all **451 lesson-reading segments** first, followed by static practice, feedback, recall prompts, lab instructions, explanations, default scenario results, and previews. It also saves word timings. Already saved recordings bypass the speech model's generation queue, and the player fetches the next segment ahead of time. The expanded course takes substantially longer to prepare than the original six lessons; the Audio preparation section in settings reports progress for the current content inventory.
 
-For a particular lesson or another narrator, select **Prepare lesson audio**. It prepares reading, practice, and lab recordings and word timings and can be canceled. Selecting Play or changing lessons or voices cancels this manual preparation. Read-aloud controls are available for lab instructions, results, explanations, and spaced recall prompts.
+For a particular lesson or another narrator, select **Prepare lesson audio**. It prepares reading, practice, and lab recordings and word timings and can be canceled. Selecting Play or changing lessons or voices cancels this manual preparation. Read-aloud controls are available for lab instructions, results, explanations, and spaced recall prompts. A lab query or scenario change also stops active result narration and clears its stale word highlight before the new result is shown.
 
-Other voices, changed course text, and dynamic experiment results may require initial generation. Quick cached playback does not imply instant synthesis for new text.
+Other voices, changed course text, and dynamic experiment results may require initial generation. Quick cached playback does not imply instant synthesis for new text. The expanded plan remains a preparation inventory: narrator service readiness and completion of all 815 clips are separate states, and the full course has not been acoustically reviewed.
 
 ## Local storage and processing
 

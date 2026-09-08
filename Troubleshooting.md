@@ -24,7 +24,13 @@ Setup may need an internet connection to download missing files. Browser voices 
 
 Stop the services, pull the current `main` branch, start again, and refresh the browser. Updating source files while the previous server is still running can leave its module allowlist or audio-plan status out of date. All 13 **Course units** are listed in the sidebar; expand a heading to see its lessons.
 
-If a lab answer says no supporting evidence, try a question about notes, training, or speech in units 9 or 13. The assistant searches a small authored collection using lexical matching. It does not ask Ollama or an external model to answer arbitrary questions. Record useful results in the notes field before navigating away.
+If a lab answer says no supporting evidence, try a question about notes, training, or speech in units 9 or 13. The assistant searches a small authored collection with lexical and deterministic fixed-vector ranking, evidence-coverage reranking, eligible source snapshots, and visible source spans. It abstains when evidence is insufficient and does not ask Ollama or an external model to answer arbitrary questions. Record useful results in the notes field before navigating away. Lab output is a concise narrated summary plus expandable full JSON details; changing the query or scenario stops active result narration and clears stale output.
+
+## Interpreting deterministic lab traces
+
+The new traces are teaching fixtures. Token IDs, subword boundaries, embedding lookup, decoder Q/K/V tensors, raw and scaled attention, causal masking, residuals, normalization, MLP output, logits, seeded top-k/top-p sampling, LoRA/full-rank fitting, retrieval provenance, and rollback decisions are intentionally small and inspectable. They demonstrate the mechanism without claiming to train or benchmark a production language model.
+
+Serving memory and quality rows are calculations or fixed proxies, and the reliability fixtures are not a production security guarantee. Retrieval source versions must be eligible for the fixed snapshot; freshness breaks equal-relevance ties only. The selected source, evidence spans, answer, and cache trace retain one coherent provenance record.
 
 ## Reading starts slowly
 

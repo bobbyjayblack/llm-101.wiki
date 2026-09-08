@@ -6,8 +6,8 @@ The frontend is plain HTML, CSS, and JavaScript, with no build step or Node runt
 
 | Files | Responsibility |
 | --- | --- |
-| `course.js` | Thirty lessons in thirteen units and training mathematics |
-| `labs.js`, `labs.mjs` | Shared local exercises and command-line runner |
+| `course.js` | Thirty lessons in thirteen units, lesson metadata, readings, recall, and training mathematics |
+| `labs.js`, `labs.mjs` | Shared deterministic exercises, inspectable traces, and command-line runner |
 | `app.js`, `narration.js` | Course interaction, playback, timing, and word ranges |
 | `index.html`, `style.css` | Interface and themes |
 | `server.mjs` | Local web server and audio proxy |
@@ -53,11 +53,25 @@ Wait for background preparation to finish before the inventory checks. Test arti
 
 The user command **release** authorizes reviewing pending changes, running appropriate checks, updating documentation, committing and pushing the application to `main`, and updating and pushing this wiki to `master`. Verify both remote commits before reporting completion. This convention is saved in AGENTS.md.
 
-The interface release replaces the unit dropdown with expandable lesson lists, moves reading status into the lesson, places audio preparation in settings with a header shortcut, and adds the compact-sidebar icon beside the LLM 101 title. All 19 Node tests and both browser suites passed again, covering navigation, keyboard controls, compact mode, scrolling, preparation cancellation, playback, notes, and viewport overflow.
+The interface release replaces the unit dropdown with expandable lesson lists, moves reading status into the lesson, places audio preparation in settings with a header shortcut, adds the compact-sidebar icon beside the LLM 101 title, and renders lesson guides plus inspectable lab inputs and traces. The current implementation passed 28 Node tests and both browser suites, covering navigation, keyboard controls, compact mode, scrolling, preparation cancellation, playback, notes, viewport overflow, lesson metadata/readings/recall, decoder traces, evidence notes, structured output, and cancellation of active lab narration on input changes.
+
+The research-informed curriculum release also adds token/subword and embedding artifacts, a tensor-level causal decoder with raw and scaled attention, seeded top-k/top-p sampling, an independent full-rank capacity baseline alongside LoRA, objective and reward-hacking comparisons, retrieval provenance and snapshot eligibility, and adversarial citation/refusal/canary/rollback fixtures. These are deterministic offline teaching examples. Full JSON remains available in the UI details disclosure while lab narration uses a concise canonical summary.
 
 README.md describes running and using the implemented course. COURSE-DESIGN.md separates current exercises from accessibility targets and future extensions. VERIFICATION.md records checks with their date and scope. The wiki is a separate Git repository at `https://github.com/bobbyjayblack/llm-101.wiki.git`, on `master`; the application repository uses `main`. Updating or pushing one does not update the other.
 
 When changing lessons or labs, keep the curriculum page, learner instructions, and narration inventory descriptions consistent. Preserve the original indices for notes and bookmarks. Keep historical measurements labeled by their original inventory, and check local Markdown links and the published wiki pages after a documentation release.
+
+## Current release verification
+
+Verified on 2026-09-08 against the pending curriculum release:
+
+- `node --check course.js`, `node --check labs.js`, and `node --check app.js` passed.
+- `npm.cmd test` passed: 28 tests, 0 failures.
+- `npm.cmd run test:browser` passed both browser suites, including real local playback, pause/resume/stop, highlighting, settings, fallback controls, all 30 lessons, 26 lab scenarios, quizzes, navigation, persistence, responsive layout, lesson guides, authored recall, decoder trace, evidence note, structured output, and stale lab-narration cancellation.
+- Direct Node smoke calls covered both scenarios for units 4, 5, 7, 8, 9, 12, and 13. Documentation link and whitespace checks passed for the repository.
+- The expanded lesson text invalidates stale narration through the content-plan hash. Full speech-model regeneration, complete acoustic review, Python speech checks, and a full expanded-course timing sweep were not rerun for this release; narrator readiness remains separate from completion of the current render plan.
+
+The historical measurements below retain their original six-lesson scope.
 
 ## Recorded verification
 
